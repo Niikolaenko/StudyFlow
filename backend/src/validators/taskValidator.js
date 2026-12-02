@@ -1,3 +1,4 @@
+
 const { body } = require('express-validator');
 
 const TASK_TYPES = [
@@ -56,7 +57,11 @@ const taskTypeValidator = body('taskType')
 
 const descriptionValidator = optionalNullable('description')
   .isString()
-  .withMessage('Опис повинен бути текстом');
+  .withMessage('Опис повинен бути текстом')
+  .bail()
+  .trim()
+  .isLength({ max: 5000 })
+  .withMessage('Опис не може перевищувати 5000 символів');
 
 const deadlineValidator = optionalNullable('deadline')
   .isISO8601({ strict: true, strictSeparator: true })
