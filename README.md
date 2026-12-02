@@ -25,11 +25,13 @@ StudyFlow — вебзастосунок для організації навч�
 ### Frontend
 
 - React 19
+- React DOM
 - Vite 8
 - JavaScript
 - CSS
-- React Router 7
+- React Router DOM 7
 - Chart.js
+- React Chart.js 2
 
 ### Backend
 
@@ -37,7 +39,7 @@ StudyFlow — вебзастосунок для організації навч�
 - Express.js 5
 - Sequelize ORM
 - Passport.js
-- Google OAuth 2.0
+- Passport Google OAuth 2.0
 - Express Validator
 - Express Session
 - Multer
