@@ -78,6 +78,7 @@ const statusValidator = body('status')
   .withMessage('Некоректний статус');
 
 const materialsUrlValidator = optionalNullable('materialsUrl')
+  .trim()
   .isURL({
     protocols: ['http', 'https'],
     require_protocol: true,
