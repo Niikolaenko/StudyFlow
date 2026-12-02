@@ -1,0 +1,112 @@
+.section {
+  margin-top: 24px;
+  padding: 24px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.heading h2 {
+  margin: 0;
+  font-size: 18px;
+  color: var(--color-text);
+}
+
+.heading span {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.count {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.card p {
+  margin: 12px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.purple {
+  background-color: #f2efff;
+  border-color: #e5ddff;
+  color: #6956d9;
+}
+
+.red {
+  background-color: #fff0f1;
+  border-color: #ffdddd;
+  color: #d94b59;
+}
+
+.orange {
+  background-color: #fff6e9;
+  border-color: #ffe9c7;
+  color: #c78724;
+}
+
+.green {
+  background-color: #eaf7f0;
+  border-color: #d5efdf;
+  color: #26976b;
+}
+
+.count {
+  background-color: rgba(255, 255, 255, 0.75);
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 16px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}

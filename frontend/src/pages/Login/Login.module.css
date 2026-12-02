@@ -1,0 +1,97 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--color-background, #f5f6fa);
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  padding: 48px 36px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 700;
+  color: #6c5ce7;
+  margin-bottom: 36px;
+}
+
+.title {
+  font-size: 28px;
+  margin: 0 0 14px;
+  color: #22223b;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #74748a;
+  margin-bottom: 32px;
+}
+
+.googleButton {
+  width: 100%;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid #dadce0;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #333333;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.googleButton:hover {
+  background: #f8f9fa;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.googleButton:focus-visible {
+  outline: 3px solid rgba(108, 92, 231, 0.35);
+  outline-offset: 3px;
+}
+
+.error {
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background: #fff0f0;
+  color: #c0392b;
+  font-size: 14px;
+}
+
+.note {
+  margin-top: 22px;
+  color: #88889a;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.footer {
+  margin-top: 36px;
+  padding-top: 20px;
+  border-top: 1px solid #eeeeF2;
+  color: #9999a8;
+  font-size: 12px;
+}
+
+.loading {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #74748a;
+}

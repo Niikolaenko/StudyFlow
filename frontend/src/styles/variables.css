@@ -1,0 +1,56 @@
+:root {
+  color-scheme: light;
+
+  /* Основні кольори */
+  --color-primary: #6956d9;
+  --color-primary-hover: #5744c7;
+  --color-primary-light: #f0edff;
+
+  /* Фон */
+  --color-background: #f8f9fc;
+  --color-surface: #ffffff;
+
+  /* Текст */
+  --color-text: #24243a;
+  --color-text-secondary: #77788c;
+
+  /* Межі */
+  --color-border: #e6e7ef;
+
+  /* Статуси */
+  --color-success: #22a879;
+  --color-warning: #f0a43b;
+  --color-danger: #e45d69;
+  --color-success-bg: #eaf7f0;
+  --color-danger-bg: #fff0f1;
+
+  /* Оформлення */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Шрифт */
+  --font-family: Inter, Arial, sans-serif;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-primary: #a99aff;
+  --color-primary-hover: #b9adff;
+  --color-primary-light: #30294d;
+
+  --color-background: #171923;
+  --color-surface: #222535;
+
+  --color-text: #f0f1f7;
+  --color-text-secondary: #a5a9bb;
+
+  --color-border: #393d50;
+
+  --color-success: #55c99a;
+  --color-warning: #f2b95f;
+  --color-danger: #f07883;
+  --color-success-bg: #203b34;
+  --color-danger-bg: #482a32;
+}
