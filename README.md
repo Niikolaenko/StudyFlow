@@ -79,8 +79,11 @@ StudyFlow — вебзастосунок для організації навч�
     │   │   ├── assets/
     │   │   ├── components/
     │   │   ├── context/
+    │   │   ├── hooks/
     │   │   ├── pages/
-    │   │   └── styles/
+    │   │   ├── services/
+    │   │   ├── styles/
+    │   │   └── utils/
     │   ├── package.json
     │   └── vite.config.js
     ├── .gitignore
@@ -212,8 +215,11 @@ StudyFlow побудований за клієнт-серверною архіт
 
 - `components/` — повторно використовувані компоненти інтерфейсу.
 - `context/` — контекст керування станом застосунку.
+- `hooks/` — користувацькі React hooks.
 - `pages/` — сторінки вебзастосунку.
+- `services/` — модулі взаємодії з backend.
 - `styles/` — стилі інтерфейсу.
+- `utils/` — допоміжні функції.
 - `assets/` — графічні та інші ресурси.
 
 ### Backend
