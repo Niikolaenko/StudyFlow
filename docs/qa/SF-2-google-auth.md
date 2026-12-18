@@ -10,3 +10,6 @@ US-01 / FR-01. Використати тестове середовище й о�
 | Вихід | Після успішного входу вийти, повернутися на панель та оновити сторінку | Сервер завершує сеанс, браузер видаляє cookie сеансу, повторне завантаження завдань потребує входу |
 
 Фіксувати фактичні результати окремо. Не додавати до звіту значення cookie, токени або персональні дані.
+
+## SF-2 - Session regression check
+Open the dashboard in two tabs. Sign out in the first tab. Refresh the second tab and verify that protected tasks cannot be loaded until sign-in.
